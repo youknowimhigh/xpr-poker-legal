@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#142f30;--muted:#4b6564;--link:#07634e;--edge:#d7e2db;--felt:#12473f;--gold:#ffdf80}
+body{margin:0;color:var(--text);background:#fafbf7;font:17px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #de8923;outline-offset:4px}
+.wrap{width:min(1060px,90%);margin:0 auto}
+header{background:var(--felt);color:white}
+header .wrap,nav,.brand,footer,.entry{display:flex;align-items:center}
+header .wrap,footer,.entry{justify-content:space-between}
+header .wrap{min-height:84px;gap:16px}
+.brand{font-size:21px;letter-spacing:-.7px;font-weight:800;gap:10px}
+.brand svg{height:36px;width:36px}
+header a{color:white;text-decoration:none}
+nav{gap:26px;font-size:15px;font-weight:600}
+nav [aria-current],nav a:hover{color:var(--gold);text-decoration:underline;text-underline-offset:7px}
+main{padding:64px 0}
+.intro{border-bottom:1px solid var(--edge);padding-bottom:32px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(38px,5.6vw,66px);letter-spacing:-.05em;line-height:1.07;font-weight:780}
+h2{font-size:clamp(23px,3vw,29px);line-height:1.2;letter-spacing:-.035em}
+.lede{margin-top:22px;max-width:65ch;color:#375753;font-size:1.12em}
+small,.eyebrow{display:block;color:var(--muted);font-size:14px}
+small{margin-top:18px}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:750;font-size:12px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:235px minmax(0,690px);gap:clamp(48px,8vw,108px);padding-top:40px}
+aside{position:sticky;top:32px;align-self:start}
+ol{list-style:none;padding:0;margin:0;counter-reset:n}
+li{counter-increment:n;padding:7px 0;font-size:14px;font-weight:600;line-height:1.45}
+li a{display:flex;text-decoration:none;color:var(--muted);gap:12px}
+li a:before{content:counter(n,decimal-leading-zero);color:var(--link);font-variant-numeric:tabular-nums;font-weight:750}
+li a:hover{text-decoration:underline}
+section{scroll-margin:32px}
+section+section{padding-top:34px;margin-top:34px;border-top:1px solid var(--edge)}
+section p{margin-top:16px}
+footer{padding:26px 0 40px;border-top:1px solid var(--edge);color:var(--muted);gap:15px;flex-wrap:wrap;font-size:15px}
+.entry{font-weight:730;font-size:22px;padding:22px 0;text-decoration:none;border-bottom:1px solid var(--edge)}
+.entry:hover{text-decoration:underline}
+.entry span{font-size:28px}
+.home{max-width:730px;margin:32px auto 60px}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:32px}aside{position:static}ol{columns:2;column-gap:18px}li{break-inside:avoid}main{padding:40px 0}article{max-width:70ch}}
+@media(max-width:570px){body{font-size:16px}.wrap{width:88%}header .wrap{flex-direction:column;align-items:flex-start;padding:18px 0 22px;gap:12px}nav{gap:22px;font-size:14px}.brand{font-size:19px}.brand svg{width:30px;height:30px}ol{columns:1}li{padding:5px 0}.grid{padding-top:25px}footer{flex-direction:column;align-items:flex-start}.home{margin:6px auto 20px}.lede{font-size:17px}}
+@media print{body{font-size:11pt;background:white}header,aside,footer a:last-child{display:none}.grid{display:block}.wrap{width:100%}main{padding:0}h2{break-after:avoid}h1:before{content:'XPR Poker · '}}
