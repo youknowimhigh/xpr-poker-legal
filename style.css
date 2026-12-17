@@ -10,7 +10,7 @@ header .wrap,nav,.brand,footer,.entry{display:flex;align-items:center}
 header .wrap,footer,.entry{justify-content:space-between}
 header .wrap{min-height:84px;gap:16px}
 .brand{font-size:21px;letter-spacing:-.7px;font-weight:800;gap:10px}
-.brand svg{height:36px;width:36px}
+.brand img{height:40px;width:40px;border-radius:50%}
 header a{color:white;text-decoration:none}
 nav{gap:26px;font-size:15px;font-weight:600}
 nav [aria-current],nav a:hover{color:var(--gold);text-decoration:underline;text-underline-offset:7px}
@@ -39,5 +39,5 @@ footer{padding:26px 0 40px;border-top:1px solid var(--edge);color:var(--muted);g
 .entry span{font-size:28px}
 .home{max-width:730px;margin:32px auto 60px}
 @media(max-width:850px){.grid{grid-template-columns:1fr;gap:32px}aside{position:static}ol{columns:2;column-gap:18px}li{break-inside:avoid}main{padding:40px 0}article{max-width:70ch}}
-@media(max-width:570px){body{font-size:16px}.wrap{width:88%}header .wrap{flex-direction:column;align-items:flex-start;padding:18px 0 22px;gap:12px}nav{gap:22px;font-size:14px}.brand{font-size:19px}.brand svg{width:30px;height:30px}ol{columns:1}li{padding:5px 0}.grid{padding-top:25px}footer{flex-direction:column;align-items:flex-start}.home{margin:6px auto 20px}.lede{font-size:17px}}
+@media(max-width:570px){body{font-size:16px}.wrap{width:88%}header .wrap{flex-direction:column;align-items:flex-start;padding:18px 0 22px;gap:12px}nav{gap:22px;font-size:14px}.brand{font-size:19px}.brand img{width:34px;height:34px}ol{columns:1}li{padding:5px 0}.grid{padding-top:25px}footer{flex-direction:column;align-items:flex-start}.home{margin:6px auto 20px}.lede{font-size:17px}}
 @media print{body{font-size:11pt;background:white}header,aside,footer a:last-child{display:none}.grid{display:block}.wrap{width:100%}main{padding:0}h2{break-after:avoid}h1:before{content:'XPR Poker · '}}
